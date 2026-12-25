@@ -14,6 +14,8 @@ No Node.js or terminal required — grab the latest `.exe` from [**GitHub Releas
 - **`OneCal-Setup-1.0.0.exe`** — Standard Windows installer with Start Menu & Desktop shortcuts
 - **`OneCal-Portable-1.0.0.exe`** — Run directly without installing
 
+> **Windows SmartScreen note:** Because this is a free, unsigned open-source build, Windows may show *"Windows protected your PC"* on first launch. Click **More info → Run anyway** (or build from source below).
+
 ## Features
 - **One UI 8 Glassmorphic Design**
   - Floating translucent pill toolbars (`backdrop-blur-xl`) with subtle specular borders
