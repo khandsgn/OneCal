@@ -27,7 +27,7 @@ jobs:
         run: npm ci
 
       - name: Build Windows executables (.exe)
-        run: npm run dist:win
+        run: npm run dist:win -- --publish never
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
