@@ -54,6 +54,12 @@ npm start
 npm run app:dev
 ```
 
+### Build Windows `.exe` (Installer + Portable)
+```bash
+npm run dist:win
+```
+The compiled `.exe` files are output to `release/` (`OneCal-Setup-1.0.0.exe` installer and `OneCal-Portable-1.0.0.exe`).
+
 > **Windows PowerShell tip:** If launching from an IDE terminal that sets `ELECTRON_RUN_AS_NODE=1`, clear it first:
 > ```powershell
 > Remove-Item Env:ELECTRON_RUN_AS_NODE -ErrorAction SilentlyContinue
