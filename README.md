@@ -76,5 +76,8 @@ npm run app:dev
 - **Dates & Icons:** `date-fns`, `lucide-react`
 - **Sync:** Native `fetch` (Google Calendar REST API v3, RFC 4791 CalDAV, RFC 5545 iCalendar)
 
+## Author
+Made by [**khandsgn.uz**](https://khandsgn.uz) ([@khandsgn](https://github.com/khandsgn)).
+
 ## License
 Released under the [MIT License](./LICENSE).

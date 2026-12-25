@@ -2,6 +2,12 @@
   "name": "onecal",
   "version": "1.0.0",
   "description": "OneCal — One UI 8 inspired desktop calendar with Google Calendar, CalDAV, and ICS sync",
+  "author": "khandsgn.uz <https://khandsgn.uz>",
+  "homepage": "https://khandsgn.uz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/khandsgn/OneCal.git"
+  },
   "license": "MIT",
   "main": "dist-electron/main.js",
   "scripts": {
