@@ -1,8 +1,18 @@
 # OneCal
 
+![Electron](https://img.shields.io/badge/Electron-35-47848F?logo=electron&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
+
 A clean, modern desktop calendar inspired by **One UI 8** (Galaxy Tab landscape layout), built with **Electron + React + TypeScript + Tailwind CSS**.
 
 > **Disclaimer:** OneCal is an unofficial, fan-made open-source project inspired by the One UI 8 design language. It is not affiliated with, endorsed by, or connected to Samsung Electronics.
+
+## Download (Windows)
+No Node.js or terminal required — grab the latest `.exe` from [**GitHub Releases**](https://github.com/khandsgn/OneCal/releases/latest):
+- **`OneCal-Setup-1.0.0.exe`** — Standard Windows installer with Start Menu & Desktop shortcuts
+- **`OneCal-Portable-1.0.0.exe`** — Run directly without installing
 
 ## Features
 - **One UI 8 Glassmorphic Design**
@@ -36,7 +46,7 @@ Samsung Cloud does not expose a public third-party Calendar or CalDAV API. To ke
 2. Add your **Google** (or **CalDAV**) account inside your phone's calendar app and set it as the default calendar.
 3. Open **OneCal → Settings → Device Sync** and connect that same account.
 
-## Getting Started
+## Build From Source
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) 18+
@@ -58,7 +68,7 @@ npm run app:dev
 ```bash
 npm run dist:win
 ```
-The compiled `.exe` files are output to `release/` (`OneCal-Setup-1.0.0.exe` installer and `OneCal-Portable-1.0.0.exe`).
+The compiled `.exe` files are output to `release/` (`OneCal-Setup-1.0.0.exe` and `OneCal-Portable-1.0.0.exe`).
 
 > **Windows PowerShell tip:** If launching from an IDE terminal that sets `ELECTRON_RUN_AS_NODE=1`, clear it first:
 > ```powershell
@@ -77,7 +87,7 @@ The compiled `.exe` files are output to `release/` (`OneCal-Setup-1.0.0.exe` ins
 | `Esc` | Close active modal |
 
 ## Tech Stack
-- **Desktop:** Electron 35
+- **Desktop:** Electron 35 + electron-builder
 - **Frontend:** React 19, TypeScript, Tailwind CSS 3, Vite 6
 - **Dates & Icons:** `date-fns`, `lucide-react`
 - **Sync:** Native `fetch` (Google Calendar REST API v3, RFC 4791 CalDAV, RFC 5545 iCalendar)
